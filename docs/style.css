@@ -103,6 +103,18 @@ h2 { margin: 0; font-size: clamp(38px, 5vw, 57px); line-height: 1.08; letter-spa
 .gear-note { display: flex; align-items: flex-start; gap: 9px; margin-top: 18px; color: #9c91a9; font-size: 9px; line-height: 1.7; }
 .gear-note .status-dot { width: 6px; height: 6px; margin-top: 4px; }
 
+.patch-notes-section { padding: 82px 0 91px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, rgba(27, 21, 40, .45), rgba(17, 13, 29, .72)); }
+.patch-notes-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 36px; margin: 30px 0; }
+.patch-notes-heading > p { max-width: 310px; margin: 0 0 5px; color: var(--muted); font-size: 12px; line-height: 1.85; }
+.release-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.release-card { padding: 20px; border: 1px solid var(--line); border-radius: 5px; background: linear-gradient(145deg, rgba(33, 25, 48, .82), rgba(24, 19, 35, .55)); }
+.release-card-current { border-color: rgba(167, 124, 255, .4); background: linear-gradient(145deg, rgba(84, 55, 128, .27), rgba(24, 19, 35, .72)); }
+.release-card header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.release-card h3 { margin: 0; font: 500 14px var(--mono); color: #e4d7ff; }
+.release-badge { padding: 4px 7px; border: 1px solid rgba(167, 124, 255, .3); border-radius: 3px; color: #c4aaff; font: 7px var(--mono); letter-spacing: .12em; }
+.release-card ul { display: grid; gap: 8px; padding-left: 17px; margin: 0; color: #a59bb7; font-size: 10px; line-height: 1.75; }
+.release-card li::marker { color: var(--purple); }
+
 .install-section { padding-top: 87px; padding-bottom: 89px; }
 .install-card { display: grid; grid-template-columns: 1fr .9fr; gap: 60px; padding: 39px; margin-top: 27px; border: 1px solid var(--line); border-radius: 6px; background: radial-gradient(ellipse at 0% 100%, rgba(126, 83, 203, .15), transparent 47%), var(--surface); }
 .install-copy .eyebrow { margin-bottom: 17px; font-size: 8px; }
@@ -136,6 +148,7 @@ code { color: #c5aaff; font: 9px var(--mono); }
   .feature-card { min-height: 220px; }
   .gear-display { gap: 25px; }
   .install-card { gap: 30px; padding: 28px; }
+  .release-list { grid-template-columns: 1fr; }
 }
 @media (max-width: 580px) {
   .topbar { padding: 0 18px; }
@@ -157,11 +170,14 @@ code { color: #c5aaff; font: 9px var(--mono); }
   .intro { padding-top: 63px; padding-bottom: 68px; }
   .intro-grid, .gear-heading { display: block; margin-top: 24px; }
   .intro-grid > p, .gear-heading > p { margin-top: 17px; }
+  .patch-notes-heading { display: block; margin-top: 24px; }
+  .patch-notes-heading > p { margin-top: 17px; }
   .feature-grid { gap: 9px; }
   .feature-card { min-height: 226px; padding: 15px 12px; }
   .feature-card h3 { font-size: 13px; }
   .feature-card > p { font-size: 9px; }
   .gear-section { padding: 62px 0; }
+  .patch-notes-section { padding: 62px 0; }
   .gear-display { grid-template-columns: 1fr; gap: 22px; margin-top: 28px; }
   .armor-art { min-height: 255px; }
   .install-section { padding-top: 63px; padding-bottom: 65px; }
